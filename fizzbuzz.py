@@ -7,4 +7,6 @@ def fizzbuzz(number):
         return str("Buzz")
     return str(number)
 
+print(fizzbuzz(77))
+
 
