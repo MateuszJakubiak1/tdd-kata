@@ -1,7 +1,7 @@
 MIN_LENGHT = 8
 
 def validate_password(password):
-    pass
+    return[]
 
 def is_validate_password(password):
     pass
