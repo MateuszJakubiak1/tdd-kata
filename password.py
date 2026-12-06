@@ -6,7 +6,10 @@ def validate_password(password):
     if len(password) < MIN_LENGHT:
         errors.append("too short")
 
-    return errors
+    if not any(char.isdigit() for char in password):
+        errors.append("no digit")
 
-def is_validate_password(password):
-    pass
+    if not any(char.isupper() for char in password):
+        errors.append("no uppercase letter")
+
+    return errors
