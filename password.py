@@ -1,3 +1,5 @@
+import string
+
 MIN_LENGHT = 8
 
 def validate_password(password):
@@ -12,4 +14,10 @@ def validate_password(password):
     if not any(char.isupper() for char in password):
         errors.append("no uppercase letter")
 
+    if not any(char in string.punctuation for char in password):
+        errors.append("no special character")
+
     return errors
+
+def is_valid_password(password):
+    return len(validate_password(password)) == 0
