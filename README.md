@@ -16,3 +16,16 @@
 > 5. `get(bug_id)` zwraca zgłoszenie; nieistniejący numer → `KeyError`.
 > 6. `close(bug_id)` zamyka zgłoszenie – nie jest już na liście otwartych.
 > 7. `count_by_severity(severity)` – liczba **otwartych** zgłoszeń o danym priorytecie.
+
+ 3. Ćwiczenie podsumowujące – walidator hasła
+
+**Wymagania** – funkcja `validate_password(password)` zwraca **listę błędów** (pusta lista = hasło poprawne):
+
+| Reguła | Komunikat błędu |
+|---|---|
+| co najmniej 8 znaków | `"too short"` |
+| co najmniej jedna cyfra | `"no digit"` |
+| co najmniej jedna wielka litera | `"no uppercase letter"` |
+| co najmniej jeden znak specjalny (`string.punctuation`) | `"no special character"` |
+
+Dodatkowo `is_valid_password(password)` zwraca `True`/`False`.
